@@ -32,3 +32,19 @@ En el contexto de la puesta en producción, Git no es solo una comodidad:
 - **Remoto**: la copia alojada en un servidor, en nuestro caso GitHub.
 - **Área de preparación** (*staging*): la zona intermedia donde se eligen qué
   cambios entran en el siguiente commit.
+
+## Comandos básicos del día a día
+
+```bash
+git status                  # qué ha cambiado y qué está preparado
+git diff                    # los cambios aún no preparados, línea a línea
+git add archivo             # prepara un archivo para el siguiente commit
+git commit -m "Mensaje"     # confirma los cambios preparados
+git log --oneline --graph   # historial compacto, con la forma de las ramas
+git pull origin main        # trae e integra los cambios del remoto
+git push origin mi-rama     # publica la rama en el remoto
+```
+
+La pareja `git status` y `git diff` es la que más se usa: conviene ejecutarlas
+siempre antes de un commit para no subir cambios a medias ni archivos que no
+tocaban.
