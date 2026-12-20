@@ -23,4 +23,4 @@ mediante una Pull Request aprobada por la otra persona.
 
 ## Estado del manual
 
-- Estado: sección de introducción añadida (v0.1)
+- Estado: secciones de introducción y claves SSH añadidas (v0.1)
