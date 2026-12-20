@@ -26,6 +26,11 @@ El comando pregunta dónde guardar el par de claves y permite protegerlo con una
 - `id_ed25519`, la clave privada.
 - `id_ed25519.pub`, la clave pública.
 
+> **La clave privada no se comparte nunca.** No se envía por correo ni por chat,
+> no se sube al repositorio y no se copia a equipos de terceros. Si se sospecha
+> que ha quedado expuesta, se revoca la clave pública en GitHub y se genera un
+> par nuevo. Lo único que se entrega a GitHub es el archivo `.pub`.
+
 ## Registrar la clave pública en GitHub
 
 Se copia el contenido del archivo `.pub`:
