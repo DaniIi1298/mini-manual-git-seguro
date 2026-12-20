@@ -42,6 +42,50 @@ cat ~/.ssh/id_ed25519.pub
 Y se pega en *Settings › SSH and GPG keys › New SSH key*, eligiendo el tipo
 *Authentication Key*.
 
+
+## Verificar la conexión
+
+Antes de clonar nada conviene comprobar que la autenticación funciona:
+
+```bash
+ssh -T git@github.com
+```
+
+La primera vez SSH pide confirmar la huella del servidor de GitHub, que queda
+registrada en `~/.ssh/known_hosts`. Si todo es correcto, la respuesta es:
+
+```
+Hi <usuario>! You've successfully authenticated, but GitHub does not provide shell access.
+```
+
+Que avise de que no hay acceso a shell es lo esperado: GitHub solo usa SSH para
+operaciones de Git, no para abrir sesiones remotas.
+
+Si en su lugar aparece `Permission denied (publickey)`, lo habitual es que el
+agente SSH no tenga cargada la clave:
+
+```bash
+eval "$(ssh-agent -s)"
+ssh-add ~/.ssh/id_ed25519
+```
+```
+
+---
+
+## Comandos
+
+```bash
+git add docs/02-claves-ssh.md
+git commit -m "Aclara que la clave privada no debe compartirse nunca"
+
+git add docs/02-claves-ssh.md
+git commit -m "Añade la verificación de la conexión con ssh -T"
+
+git push
+
+
+
+
 ## Usar SSH al clonar
 
 ```bash
