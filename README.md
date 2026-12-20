@@ -23,4 +23,4 @@ mediante una Pull Request aprobada por la otra persona.
 
 ## Estado del manual
 
-- Estado: en construcción
+- Estado: sección de introducción añadida (v0.1)
